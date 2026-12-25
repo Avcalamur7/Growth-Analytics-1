@@ -7,7 +7,7 @@ This project analyzes customer behavior in an e-commerce store to identify where
 
 The objective is to investigate conversion bottlenecks, compare customer behavior across product categories and brands, and propose a data-driven growth experiment.
 
-The analysis follows the **OHEC framework: Observation, Hypo**esis, Evidence, and **conclusion**.
+The analysis follows the **OHEC framework: Observation, Hypothesis, Evidence, and **conclusion**.
 
 ## Dataset
 
@@ -132,7 +132,7 @@ Therefore, the hypothesis remains inconclusive.
 
 A proposed next step is an A/B test examining whether clearer product-feature information improves view-to-cart conversion.
 
-For the complete OHEC analysis, see [the report](reports/report.md).
+For the complete OHEC analysis, see [the report](reports/REPORT.MD).
 
 ## Limitations
 
